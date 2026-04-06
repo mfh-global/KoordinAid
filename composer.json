@@ -15,7 +15,8 @@
         "laravel/tinker": "^2.8",
         "meilisearch/meilisearch-php": "^1.5.0",
         "tightenco/ziggy": "^1.8",
-        "google/apiclient": "^2.15.1"
+        "google/apiclient": "^2.15.1",
+        "phpoffice/phpspreadsheet": "^5.5.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23.0",
